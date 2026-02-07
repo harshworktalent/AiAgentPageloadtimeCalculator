@@ -34,7 +34,7 @@ public class AIpageloadtime {
     private static final String OPENAI_API_KEY = "Paste your API KEY HERE";// Api key
     private static final String OPENAI_URL = "https://api.openai.com/v1/chat/completions";
 
- 
+ //Now this is correct
     public WebDriver setup() {
        
     	WebDriverManager.chromedriver().setup();
